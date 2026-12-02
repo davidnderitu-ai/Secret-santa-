@@ -1,0 +1,14 @@
+{
+  "name": "secret-santa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private Secret Santa for a small group of friends. Netlify Functions + Netlify Blobs only.",
+  "type": "module",
+  "scripts": {
+    "test": "node test/run-tests.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}
